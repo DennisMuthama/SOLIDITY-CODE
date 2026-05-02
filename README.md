@@ -7,7 +7,7 @@ A collection of Solidity smart contracts created while learning Ethereum develop
 
 ## 📁 Repository Structure
 solidity-learning/
-├── basics/ # Fundamental Solidity concepts
+├── basics/  Fundamental Solidity concepts
 │ ├── HelloWorld.sol
 │ ├── Variables.sol
 │ └── Functions.sol
