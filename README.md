@@ -38,7 +38,7 @@ git clone https://github.com/your-username/solidity-learning.git
 cd solidity-learning
 npm install
 Compiling Contracts
-bash
+use bash
 
 REMIX IDE
 
